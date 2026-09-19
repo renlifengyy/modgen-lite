@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "circuit-classifier-template-catalog-v1",
+  "catalogId": "modgen_lite_demo",
+  "pdkProfile": "generic_mos_demo",
+  "templates": [
+    {
+      "templateId": "current_mirror_demo_v0",
+      "structureType": "current_mirror",
+      "variant": "any",
+      "validationStatus": "validated",
+      "promotionStatusWhenMatched": "create_allowed",
+      "requirements": {
+        "allowedDeviceKinds": ["nmos"],
+        "allowedMasterCells": ["nmos"]
+      },
+      "evidence": ["examples/synthetic_current_mirror.sp"]
+    },
+    {
+      "templateId": "diff_pair_demo_v0",
+      "structureType": "diff_pair",
+      "variant": "any",
+      "validationStatus": "validated",
+      "promotionStatusWhenMatched": "create_allowed",
+      "requirements": {
+        "allowedDeviceKinds": ["nmos"],
+        "allowedMasterCells": ["nmos"]
+      },
+      "evidence": ["examples/synthetic_diff_pair.sp"]
+    },
+    {
+      "templateId": "common_gate_demo_v0",
+      "structureType": "common_gate_stack",
+      "variant": "any",
+      "validationStatus": "experimental",
+      "promotionStatusWhenMatched": "needs_template",
+      "evidence": []
+    }
+  ]
+}

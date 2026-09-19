@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "circuit-classifier-pdk-profile-v1",
+  "pdkProfileId": "generic_mos_demo",
+  "description": "Synthetic profile used only by the Modgen Lite examples.",
+  "deviceMasters": {
+    "nmos": ["nmos"],
+    "pmos": ["pmos"]
+  },
+  "terminalAliases": {
+    "drain": ["D", "d"],
+    "gate": ["G", "g"],
+    "source": ["S", "s"],
+    "bulk": ["B", "b", "bulk"]
+  },
+  "netRoleAliases": {
+    "vdd": ["VDD", "vdd"],
+    "vss": ["VSS", "vss", "GND", "gnd"],
+    "bias": ["BIAS", "bias", "VBIAS", "vbias"],
+    "control": ["CLK", "EN", "RST"]
+  },
+  "templateEligibility": {
+    "current_mirror": true,
+    "diff_pair": true,
+    "common_gate_stack": true,
+    "cross_coupled_pair": true
+  },
+  "templateLayerMap": {
+    "active": {"layer": "ACTIVE", "purpose": "drawing"},
+    "poly": {"layer": "POLY", "purpose": "drawing"},
+    "metal1": {"layer": "M1", "purpose": "drawing"},
+    "metal2": {"layer": "M2", "purpose": "drawing"},
+    "metal3": {"layer": "M3", "purpose": "drawing"},
+    "metalTop": {"layer": "TOP", "purpose": "drawing"}
+  },
+  "templateGuardRing": {
+    "current_mirror": {
+      "type": "generic",
+      "subType": "ring",
+      "defName": "generic_guard",
+      "netPolicy": "supply"
+    }
+  }
+}
